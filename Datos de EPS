@@ -1,0 +1,34 @@
+Datos de entrada:
+Nombre del producto
+Código del producto
+Cantidad disponible
+Precio del producto
+Fecha de registro
+Cantidad de productos vendidos
+Cantidad de productos agregados al inventario
+Categoría del producto
+Nombre del proveedor
+Número de productos en existencia
+
+Datos de proceso:
+Registrar la información de los productos
+Guardar los datos en el sistema
+Actualizar entradas y salidas del inventario
+Calcular la cantidad restante de productos
+Verificar productos agotados o con pocas existencias
+Organizar la información del inventario
+Buscar productos registrados
+Modificar información de productos
+Eliminar productos del sistema
+Generar reportes del inventario actualizado
+
+Datos de salida:
+Inventario actualizado
+Lista de productos registrados
+Cantidad disponible de cada producto
+Productos agotados o con pocas existencias
+Información organizada del inventario
+Reportes de entradas y salidas de productos
+Total de productos en existencia
+Mensajes de actualización o confirmación de registros
+Consulta rápida de productos disponibles 

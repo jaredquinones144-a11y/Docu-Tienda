@@ -1,0 +1,26 @@
+Mostrar el menú principal:
+Registrar las entradas de los productos
+Registrar salida de los productos
+Consultar el inventario
+Salir
+Esperar acción del usuario
+Si el usuario selecciona “Registrar entrada de los productos” entonces:
+Mostrar formulario
+Solicitar nombre de los productos y las cantidades
+Guardar entrada en el sistema
+Actualizar inventario
+Mostrar el mensaje de confirmación
+Si el usuario selecciona “Registrar salida de productos” entonces:
+Mostrar formulario
+Solicitar nombre de los productos y las cantidades
+Verificar existencia en inventario
+Si hay suficientes productos entonces:
+Actualizar inventario
+Mostrar mensaje de confirmación
+Si no: mostrar mensaje de error
+Si el usuario selecciona “Consultar inventario” entonces:
+Mostrar lista de productos disponibles y cantidades
+Preguntar si desea realizar otra acción
+Si la respuesta es sí, regresar al paso 1
+Si no, terminar
+Fin

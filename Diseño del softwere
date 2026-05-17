@@ -1,0 +1,50 @@
+Nombre del software:
+Sistema de Inventario para Tienda
+
+Descripción general
+El software será um sistema diseñado para ayudar a pequeñas tiendas a controlar y organizar su inventario de productos de manera digital.
+Permitirá registrar productos, actualizar existencias, controlar ventas y mostrar información organizada del inventario.
+
+Objetivo
+Facilitar la administración de productos en una tienda, reduciendo errores y mejorando el control de entradas y salidas de mercancía.
+
+Funciones principales
+Registrar productos nuevos
+Guardar nombre, precio y cantidad de productos
+Actualizar existencias automáticamente
+Registrar productos vendidos
+Mostrar productos agotados o con pocas existencias
+Consultar información de productos
+Organizar el inventario de forma rápida y sencilla
+
+Usuarios del sistema
+Dueño de la tienda
+Encargados o empleados
+
+Entradas del sistema
+Nombre del producto
+Código del producto
+Cantidad disponible
+Precio del producto
+Productos vendidos
+Productos agregados
+
+Procesos del sistema
+Registro de información
+Actualización de inventario
+Cálculo de existencias
+Organización de datos
+Verificación de productos agotados 
+
+Salidas del sistema
+Inventario actualizado
+Lista de productos disponibles
+Avisos de productos agotados
+Reportes de existencias
+
+Beneficios
+Mejor organización de la tienda
+Menos errores en registros
+Ahorro de tiempo
+Control más eficiente del inventario
+Mejor atención al cliente 
